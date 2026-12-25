@@ -51,5 +51,8 @@ Kemudian buka <http://localhost:8000> di browser.
 Contoh cara pemggunakan
 ((3sqrt(3))/(2))+((sqrt(2))/(3))
 
+live demo
+https://bahrizalmulyawan.github.io/SciCalc/index.html
+
 **SciCalc**  
 By: **Bahrizal Helmi Mulyawan**
