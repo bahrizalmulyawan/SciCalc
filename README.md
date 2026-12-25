@@ -48,6 +48,8 @@ Kemudian buka <http://localhost:8000> di browser.
 - Verifikasi hasil penting sebelum digunakan untuk keputusan teknis atau keuangan.
 
 ---
+Contoh cara pemggunakan
+((3sqrt(3))/(2))+((sqrt(2))/(3))
 
 **SciCalc**  
 By: **Bahrizal Helmi Mulyawan**
